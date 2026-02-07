@@ -1,0 +1,8 @@
+{
+  "name": "Order Tracker",
+  "description": "A comprehensive management system for Roblox and Mobile Legends transactions with automated status tracking, admin/client portals, and real-time dashboarding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
